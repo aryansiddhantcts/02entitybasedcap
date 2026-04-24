@@ -1,0 +1,26 @@
+{
+  "name": "capentityV2",
+  "version": "1.0.0",
+  "dependencies": {
+    "@sap/cds": "^9.9.0",
+    "axios": "^1.15.2",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^2.2.1"
+  },
+  "cds": {
+    "requires": {
+      "db": {
+        "kind": "sqlite",
+        "credentials": { "url": "db.sqlite" }
+      }
+    }
+  },
+  "scripts": {
+    "start": "cds-serve",
+    "dev": "cds watch",
+    "build:json": "cds -2 json srv/service.cds > service.json"
+  },
+  "private": true
+}

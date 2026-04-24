@@ -1,0 +1,13 @@
+{
+  "requires": {
+    "auth": {
+      "kind": "mocked",
+      "users": {
+        "*": true
+      }
+    }
+  },
+  "server": {
+    "port": 4004
+  }
+}

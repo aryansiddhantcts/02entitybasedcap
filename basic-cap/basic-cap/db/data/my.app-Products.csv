@@ -1,0 +1,5 @@
+ID,name,description,price,category,inStock
+"11111111-0000-0000-0000-000000000001","Laptop","High performance laptop",75000.00,"Electronics",true
+"11111111-0000-0000-0000-000000000002","Mouse","Wireless optical mouse",1500.00,"Electronics",true
+"11111111-0000-0000-0000-000000000003","Desk Chair","Ergonomic office chair",12000.00,"Furniture",true
+"11111111-0000-0000-0000-000000000004","Notebook","A4 ruled notebook",150.00,"Stationery",false
